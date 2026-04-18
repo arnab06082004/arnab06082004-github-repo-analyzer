@@ -201,7 +201,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 Your Name - ARNAB MAZUMDAR
 
-Project Link: [https://github.com/yourusername/github-repo-analyzer](https://github.com/arnab06082004/arnab06082004-github-repo-analyzer)
+Project Link: [https://github.com/arnab06082004/arnab06082004-github-repo-analyzer]
 
 ---
 
